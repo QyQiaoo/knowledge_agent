@@ -1,0 +1,83 @@
+# ===================== IDEA 相关 =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+idea_modules/
+# IDEA 运行配置
+.idea/runConfigurations/
+.idea/artifacts/
+.idea/compiler.xml
+.idea/copyright/
+
+
+# ===================== Eclipse STS 相关 =====================
+.classpath
+.project
+.c9/
+.c9ignore
+.springBeansStsCache/
+bin/
+.settings/
+.factorypath
+.springBeansStsCache
+
+# ===================== Maven 构建产物 =====================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+# ===================== Gradle 构建产物 =====================
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+# gradle 缓存
+.gradletasknamecache
+
+# ===================== 编译、打包临时文件 =====================
+*.class
+*.jar
+*.war
+*.ear
+*.logs
+*.tmp
+*.bak
+*.swp
+*~
+
+# ===================== SpringBoot 运行日志、临时文件 =====================
+logs/
+log/
+*.log
+spring.log
+spring.log.*
+dump.hprof
+heapdump.hprof
+
+# ===================== 本地环境配置（关键！防止泄露数据库密码） =====================
+# 本地开发配置，线上配置放环境变量/配置中心
+application-dev.yml
+application-dev.yaml
+application-dev.properties
+# 本地缓存、临时上传文件
+upload/
+temp/
+tmp/
+file-cache/
+
+# ===================== 数据库、缓存本地文件 =====================
+*.db
+*.sqlite
+*.sqlite3
+redis-dump.rdb
+derby.log
+derby/
+
+# ===================== 系统隐藏文件 =====================
+.DS_Store
+Thumbs.db
